@@ -37,10 +37,15 @@ class TransactionListScreen extends StatelessWidget {
                             color: tx.type == TransactionType.income
                                 ? Colors.green
                                 : Colors.red,
+                            fontWeight: FontWeight.bold,
+                            fontSize: 16,
                           ),
                         ),
                         IconButton(
-                          icon: const Icon(Icons.delete, color: Colors.grey),
+                          icon: const Icon(
+                            Icons.delete,
+                            color: Color.fromARGB(100, 100, 100, 100),
+                          ),
                           onPressed: () {
                             // เรียกเมธอด delete
                             context
@@ -62,6 +67,7 @@ class TransactionListScreen extends StatelessWidget {
             MaterialPageRoute(builder: (context) => const AddEditScreen()),
           );
         },
+        iconSize: 40,
       ),
     );
   }

@@ -21,7 +21,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Expense Tracker',
-      initialRoute: TransactionListScreen.routeName,
+      initialRoute: TransactionListScreen.routeName, // เปลี่ยนเป็นหน้าจอหลัก
       routes: {
         TransactionListScreen.routeName: (context) => const TransactionListScreen(),
         AddEditScreen.routeName: (context) => const AddEditScreen()
